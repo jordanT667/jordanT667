@@ -56,10 +56,14 @@ Angular SSR platform for applying to an engineering school entrance exam, with a
 Django platform combining online courses with PDF certificates, a B2B client space, an admin dashboard and a REST API.
 </td>
 <td width="50%" valign="top">
-<b>Vitallink</b> · <i>private project, medical domain</i>
+<a href="https://capta-media.streamlit.app"><img src="assets/projects/capta.png" alt="Capta" width="100%"></a>
+<b><a href="https://capta-media.streamlit.app">Capta</a></b> · <i>personal project, live app</i><br>
+Streamlit app that saves the audio or video of links from 14 sites (MP3, FLAC, MP4 up to 4K, subtitles). User accounts with hashed passwords and recovery keys, parallel job queues, a live library, Docker image and 164 tests. Source private.
 </td>
 </tr>
 </table>
+
+Also: **Vitallink** · <i>private project, medical domain</i>
 
 ### Tech stack
 
@@ -117,6 +121,6 @@ Also: Pandas, NumPy, Jupyter, data visualisation, REST API design, Git.
 Je conçois des produits data et IA dans la santé, de bout en bout : des données et du modèle jusqu'à l'API et à l'application mobile utilisée au quotidien.
 Diplômé d'un master Data Science & IA, je vis à Douala et **je recherche un stage professionnel** en data science ou en IA.
 
-Projets à découvrir ci-dessus : une **estimation du Nutri-Score sans tableau nutritionnel** (machine learning sur Open Food Facts), un **assistant de questions-réponses sur les recommandations nutritionnelles officielles** (RAG avec citations), **KIWIA** (coach nutritionnel, FastAPI, PostgreSQL, Flutter), une **plateforme d'inscription à un concours** (Angular) et une **plateforme de formation IA et de services B2B** (Django).
+Projets à découvrir ci-dessus : une **estimation du Nutri-Score sans tableau nutritionnel** (machine learning sur Open Food Facts), un **assistant de questions-réponses sur les recommandations nutritionnelles officielles** (RAG avec citations), **KIWIA** (coach nutritionnel, FastAPI, PostgreSQL, Flutter), une **plateforme d'inscription à un concours** (Angular), une **plateforme de formation IA et de services B2B** (Django) et **Capta**, une application Streamlit en ligne qui récupère le son ou la vidéo de liens issus de 14 sites, avec comptes utilisateurs.
 
 </details>
